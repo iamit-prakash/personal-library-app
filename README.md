@@ -1,16 +1,16 @@
-# React + Vite
+# 📚 Personal Library App
+#Demo URL
+https://personal-library-app-gamma.vercel.app/
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+#Screenshot
+<img width="1920" height="1080" alt="Screenshot (1203)" src="https://github.com/user-attachments/assets/cae6358a-1707-4f15-9210-d666da3c8256" />
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack: React.js, JavaScript, Bootstrap, CSS
+- Built a responsive personal library application using React.js
+- Implemented features to add, delete, and manage books dynamically
+- Created read and unread book status functionality
+- Added book filtering based on reading status
+- Used React Hooks and conditional rendering for dynamic UI updates
+- Designed reusable components with clean and responsive styling using Bootstrap and CSS
+- Deployed the application on Vercel
